@@ -1,0 +1,16 @@
+
+nav {
+    font-family: 'Open Sans'
+}
+
+
+nav li { display: inline-block; 
+
+}
+
+.link {
+    text-decoration: none;
+    color: red;
+}
+
+
