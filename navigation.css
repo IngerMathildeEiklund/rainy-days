@@ -1,30 +1,29 @@
 
 nav {
-    font-family: 'Open Sans'
+    font-family: 'Open Sans';
+    font-size: 1.3rem;
 }
-
 
 nav li { 
 display: inline-block; 
-
+padding: 16px 16px 16px;
 }
 
 ul {
   list-style-type: none;
-  margin: 0;
-  padding: 0;
   overflow: hidden;
-  background-color: #22224e;
-}
-
-.link {
-    text-decoration: none;
-    color: rgb(255, 255, 255);
-    float: none;
-    font-size: 5 rem;
+  background-color: #0c2d33;
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
 }
 ul li a:hover {
-  text-decoration:underline #ffffff;
-  
+  text-decoration: underline #d8d8d8;
 }
+.link {
+    text-decoration: none;
+    color: rgb(219, 219, 219);
+    float: none;
+}
+
 
