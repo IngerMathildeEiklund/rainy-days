@@ -4,13 +4,27 @@ nav {
 }
 
 
-nav li { display: inline-block; 
+nav li { 
+display: inline-block; 
 
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #22224e;
 }
 
 .link {
     text-decoration: none;
-    color: red;
+    color: rgb(255, 255, 255);
+    float: none;
+    font-size: 5 rem;
 }
-
+ul li a:hover {
+  text-decoration:underline #ffffff;
+  
+}
 

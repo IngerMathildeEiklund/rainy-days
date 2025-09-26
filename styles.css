@@ -1,15 +1,28 @@
-@font-face{
-    font-family: 'Open Sans';
-    src: url("/fonts/OpenSans-VariableFont_wdth\,wght.ttf") format("woff2"), url("/fonts/OpenSans-Regular-webfont.woff") format("woff");
-    
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-VariableFont_wdth\,wght.ttf") format("woff2"),
+     url("/fonts/OpenSans-Regular-webfont.woff")  format("woff");
+}
+@font-face { 
+    font-family: 'Roboto';
+    src: url("/fonts/Roboto-VariableFont_wdth\,wght.ttf");
 }
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  }
-
-h1,h2,p {
-    font-family: 'Open Sans';
 }
 
+h1,
+h2,
+p {
+  font-family: "Open Sans";
+}
+
+img {
+  max-width: 300px;
+}
+
+#logoRainyDays {
+  margin: 10px;
+}
